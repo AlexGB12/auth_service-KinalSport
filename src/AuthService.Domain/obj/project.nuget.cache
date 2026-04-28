@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "30pq4wx8H9k=",
+  "success": true,
+  "projectFilePath": "C:\\2022434\\KinalSport\\auth_service\\src\\AuthService.Domain\\AuthService.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alexg\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
